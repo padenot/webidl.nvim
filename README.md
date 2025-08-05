@@ -21,13 +21,13 @@ Using [lazy.nvim](https://github.com/folke/lazy.nvim):
   'padenot/webidl.nvim',
   dependencies = { 'nvim-treesitter/nvim-treesitter' }
 }
+```
 
 Using plug:
 
 ```
-``````
 Plug 'padenot/webidl.nvim'
-``````
+```
 
 # License
 
